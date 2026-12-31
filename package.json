@@ -1,0 +1,76 @@
+{
+  "name": "bigtime-weather",
+  "author": "ysuzuki",
+  "version": "1.0.1",
+  "keywords": [
+    "pebble-app",
+    "watchface",
+    "weather",
+    "large-text"
+  ],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "BigTime Rain",
+    "uuid": "524348ff-0b8b-4e00-8958-6d6ffbfb7b9d",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "emery"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "capabilities": [
+      "location"
+    ],
+    "messageKeys": [
+      "REQUEST",
+      "START",
+      "PRECIP",
+      "TEMP_MIN",
+      "TEMP_MAX",
+      "PLACE"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "font",
+          "name": "FONT_BEBAS_WDAY_56",
+          "file": "fonts/BebasNeue-Regular.ttf",
+          "characterRegex": "[A-Z]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_BEBAS_DATE_52",
+          "file": "fonts/BebasNeue-Regular.ttf",
+          "characterRegex": "[0-9/]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_BEBAS_TEMP_38",
+          "file": "fonts/BebasNeue-Regular.ttf",
+          "characterRegex": "[0-9/-]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_BEBAS_SMALL_20",
+          "file": "fonts/BebasNeue-Regular.ttf",
+          "characterRegex": "[A-Z '\u00b0\u2026-]"
+        }
+      ]
+    },
+    "usesPermissions": [
+      "Location",
+      {
+        "name": "Internet",
+        "parameters": {
+          "domains": [
+            "api.open-meteo.com",
+            "api.bigdatacloud.net"
+          ]
+        }
+      }
+    ]
+  }
+}
